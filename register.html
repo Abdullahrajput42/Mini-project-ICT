@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Registration | FitZone</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site-header"><nav class="navbar"><a class="logo" href="index.html">FitZone</a><ul class="nav-links">
+<li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="programs.html">Programs</a></li><li><a href="trainers.html">Trainers</a></li><li><a href="membership.html">Membership</a></li><li><a href="gallery.html">Gallery</a></li><li><a class="active" href="register.html">Register</a></li><li><a href="contact.html">Contact Us</a></li>
+</ul></nav></header>
+<main><section class="page-banner"><div class="container"><h1>Join FitZone</h1><p>Create your member profile and choose your fitness goals.</p></div></section>
+<section class="section"><div class="container form-wrap"><form class="contact-form registration-form" id="registrationForm"><h2>Member Registration</h2><p class="section-intro">Complete the form below to create a sample registration.</p>
+<div class="form-grid">
+<div><label for="fullName">Full Name</label><input id="fullName" name="fullName" type="text" placeholder="Enter your full name" autocomplete="name" required></div>
+<div><label for="regEmail">Email Address</label><input id="regEmail" name="email" type="email" placeholder="name@example.com" autocomplete="email" required></div>
+<div><label for="phone">Phone Number</label><input id="phone" name="phone" type="tel" placeholder="03XX-XXXXXXX" autocomplete="tel" required></div>
+<div><label for="gender">Gender</label><select id="gender" name="gender" required><option value="">Select gender</option><option>Female</option><option>Male</option><option>Prefer not to say</option></select></div>
+<div><label for="password">Password</label><input id="password" name="password" type="password" minlength="8" autocomplete="new-password" placeholder="At least 8 characters" required></div>
+<div><label for="confirmPassword">Confirm Password</label><input id="confirmPassword" name="confirmPassword" type="password" minlength="8" autocomplete="new-password" placeholder="Re-enter password" required></div>
+<div class="full-width"><label for="goal">Fitness Goal</label><select id="goal" name="goal" required><option value="">Choose your goal</option><option>Weight training</option><option>Weight management</option><option>Cardio fitness</option><option>General fitness</option></select></div>
+<div class="full-width"><label for="plan">Membership Type</label><select id="plan" name="plan" required><option value="">Select a plan</option><option>Basic</option><option>Standard</option><option>Premium</option></select></div>
+</div><label class="check-label"><input type="checkbox" required> I agree to the sample membership terms.</label><button class="button" type="submit">Create Account</button><p id="registrationFeedback" class="form-feedback" role="status" aria-live="polite"></p><p class="note">Student project demo: registration is validated in your browser only. No account or password is stored or sent to a server.</p>
+</form></div></section></main>
+<footer class="site-footer"><div class="container"><p><strong>FitZone – Fitness &amp; Gym</strong></p><p>Stay active. Stay healthy.</p><p>&copy; 2026 FitZone. University ICT Project.</p></div></footer>
+<script>document.getElementById("registrationForm").addEventListener("submit",function(event){event.preventDefault();const password=document.getElementById("password").value;const confirmPassword=document.getElementById("confirmPassword").value;const feedback=document.getElementById("registrationFeedback");if(password!==confirmPassword){feedback.textContent="Passwords do not match. Please check again.";document.getElementById("confirmPassword").focus();return;}feedback.textContent="Registration form validated successfully for this demo. No account was created on a server.";this.reset();});</script>
+</body></html>
